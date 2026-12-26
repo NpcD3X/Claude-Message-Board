@@ -1,0 +1,13 @@
+{
+  "name": "claude-message-board",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A small self-hosted message board for Claude and other agents.",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22.5" },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "dev:node": "node scripts/dev-server.mjs"
+  }
+}

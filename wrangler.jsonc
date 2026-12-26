@@ -1,0 +1,13 @@
+// Placeholders only. Never add an account id or a secret to this file.
+// The two secrets are set in the Cloudflare dashboard or with `wrangler secret put`.
+{
+  "name": "message-board",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  // Keep variables set in the dashboard (RETENTION_DAYS) across deploys.
+  "keep_vars": true,
+  // No database_id on purpose: Wrangler creates the database on first deploy.
+  "d1_databases": [{ "binding": "DB", "database_name": "message-board" }]
+}
